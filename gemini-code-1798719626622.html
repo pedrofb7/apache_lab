@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apache Lab | Networks</title>
+  <style>
+    /* Basic Reset */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Courier New", Courier, monospace;
+      background-color: #0d1117;
+      color: #c9d1d9;
+      line-height: 1.6;
+      padding: 2rem;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      border: 1px solid #30363d;
+      border-radius: 6px;
+      background-color: #161b22;
+      padding: 2rem;
+    }
+
+    header {
+      border-bottom: 1px solid #30363d;
+      padding-bottom: 1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    h1 {
+      color: #58a6ff;
+      font-size: 1.8rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .status-badge {
+      display: inline-block;
+      background-color: #238636;
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: bold;
+      padding: 0.2rem 0.6rem;
+      border-radius: 12px;
+      text-transform: uppercase;
+    }
+
+    h2 {
+      color: #f0f6fc;
+      font-size: 1.2rem;
+      margin: 1.5rem 0 0.75rem;
+    }
+
+    p {
+      margin-bottom: 1rem;
+      color: #8b949e;
+    }
+
+    /* Simple Grid for Lab Metrics */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    .card {
+      background-color: #0d1117;
+      border: 1px solid #30363d;
+      border-radius: 4px;
+      padding: 1rem;
+    }
+
+    .card strong {
+      display: block;
+      color: #58a6ff;
+      margin-bottom: 0.25rem;
+    }
+
+    ul {
+      margin-left: 1.5rem;
+      color: #8b949e;
+    }
+
+    li {
+      margin-bottom: 0.4rem;
+    }
+
+    footer {
+      margin-top: 2rem;
+      padding-top: 1rem;
+      border-top: 1px solid #30363d;
+      font-size: 0.85rem;
+      color: #6e7681;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <span class="status-badge">HTTP 200 OK</span>
+      <h1>Network Lab Node</h1>
+      <p>Apache HTTP Server is running and serving this page.</p>
+    </header>
+
+    <main>
+      <section>
+        <h2>Core Protocols Under Test</h2>
+        <div class="grid">
+          <div class="card">
+            <strong>TCP/IP</strong>
+            Connection-oriented transport and packet routing across subnets.
+          </div>
+          <div class="card">
+            <strong>HTTP / HTTPS</strong>
+            Application-layer request/response cycle on ports 80 and 443.
+          </div>
+          <div class="card">
+            <strong>DNS</strong>
+            Resolving local hostnames to server IPv4/IPv6 addresses.
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Quick Lab Checklist</h2>
+        <ul>
+          <li>Verify the server responds to <code>curl -I http://localhost</code>.</li>
+          <li>Check Apache access logs for incoming client IPs and status codes.</li>
+          <li>Test firewall rules to ensure port 80 is reachable from client nodes.</li>
+          <li>Validate VirtualHost routing if serving multiple domains.</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      Lab Test Page &bull; Powered by Apache HTTP Server
+    </footer>
+  </div>
+
+</body>
+</html>
